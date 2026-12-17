@@ -47,3 +47,8 @@ python3 study-web-scaffold/scripts/validate_page.py study-page.html --timeout 30
 
 - 两个 Skill 均已在 DSH 0.3.0-rc.2 / macOS 上实测通过（`BANK PASS`、`SELFTEST PASS`）。
 - `study-web-scaffold` 的页面模板支持单选 / 数值（含分数）/ 填空，文本按纯文本渲染；如需数学排版请自行内联 KaTeX 资源。
+
+## 相关项目
+
+- **[dsa1-interactive](https://github.com/Whisper634/dsa1-interactive)** — 用同一套「内容与引擎分离」思路做的完整互动课程站：13 章、38 节、自动判分练习、错题本、易错动作营、限时模拟卷与学习统计；含 GitHub Pages 在线演示与 MIT 许可，可作为 `study-web-scaffold` 的进阶参考。
+  ![dsa1-interactive 首页](https://raw.githubusercontent.com/Whisper634/dsa1-interactive/main/docs/screenshot-home.jpg)
