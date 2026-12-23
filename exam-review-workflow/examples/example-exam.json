@@ -1,0 +1,44 @@
+{
+  "title": "示例：离散数学 30 分钟小卷",
+  "subtitle": "4 道选择自动判分，填空、计算、证明交卷后自评。",
+  "minutes": 30,
+  "total": 70,
+  "storageKey": "exam-review-demo-v1",
+  "sections": [
+    {
+      "name": "一、选择题（每题 5 分，共 20 分）",
+      "kind": "选择",
+      "points": 5,
+      "items": [
+        {"q": "设 $p$：完成实验，$q$：获准答辩。命题「只有 $p$ 才 $q$」的符号化是（　）", "options": ["$p\\to q$", "$q\\to p$", "$\\neg p\\to q$", "$q\\to\\neg p$"], "ans": "B", "sol": "「只有 $p$ 才 $q$」表示 $p$ 是 $q$ 的必要条件，即 $q\\to p$。"},
+        {"q": "与 $\\neg(p\\to q)$ 等值的公式是（　）", "options": ["$p\\wedge\\neg q$", "$\\neg p\\wedge q$", "$p\\vee\\neg q$", "$\\neg p\\vee q$"], "ans": "A", "sol": "$p\\to q\\Leftrightarrow\\neg p\\vee q$，故 $\\neg(p\\to q)\\Leftrightarrow p\\wedge\\neg q$。"},
+        {"q": "命题「若 $1+1=3$，则 $2+2=5$」的真值是（　）", "options": ["真", "假", "无法确定", "不是命题"], "ans": "A", "sol": "蕴涵的前件为假时整个蕴涵为真。"},
+        {"q": "集合 $A=\\{1,2\\}$ 的幂集 $P(A)$ 有多少个元素？（　）", "options": ["2", "3", "4", "8"], "ans": "C", "sol": "$|P(A)|=2^{|A|}=2^2=4$。"}
+      ]
+    },
+    {
+      "name": "二、填空题（每题 10 分，共 10 分）",
+      "kind": "填空",
+      "points": 10,
+      "items": [
+        {"q": "设 $A=\\{1,2,3\\}$，$R=\\{\\langle1,2\\rangle,\\langle2,3\\rangle\\}$，则传递闭包 $t(R)$ 有 ____ 个有序对。", "ans": "3", "sol": "$t(R)=R\\cup R^2=\\{\\langle1,2\\rangle,\\langle2,3\\rangle,\\langle1,3\\rangle\\}$，共 3 个。"}
+      ]
+    },
+    {
+      "name": "三、计算题（每题 20 分，共 20 分）",
+      "kind": "计算",
+      "points": 20,
+      "items": [
+        {"q": "设 $A=\\{1,2\\}$，$B=\\{2,3\\}$，求 $A\\oplus B$。", "ans": "$\\{1,3\\}$", "sol": "$A\\oplus B=(A-B)\\cup(B-A)=\\{1\\}\\cup\\{3\\}=\\{1,3\\}$。"}
+      ]
+    },
+    {
+      "name": "四、证明题（每题 20 分，共 20 分）",
+      "kind": "证明",
+      "points": 20,
+      "items": [
+        {"q": "证明集合恒等式 $A-(B\\cup C)=(A-B)\\cap(A-C)$。", "ans": "任取 $x$，$x\\in A-(B\\cup C)\\Leftrightarrow x\\in A\\wedge x\\notin B\\wedge x\\notin C\\Leftrightarrow x\\in(A-B)\\cap(A-C)$。", "sol": "用元素法：先写 $x\\in A-(B\\cup C)$ 的定义，再用德摩根律化为 $x\\notin B\\wedge x\\notin C$，最后合并为交集定义。"}
+      ]
+    }
+  ]
+}
